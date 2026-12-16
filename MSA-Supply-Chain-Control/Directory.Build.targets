@@ -1,6 +1,0 @@
-<Project>
-  <Target Name="CheckCs2Managed" BeforeTargets="ResolveAssemblyReferences">
-    <Error Condition="'$(Cs2Managed)' == '' or !Exists('$(Cs2Managed)/Game.dll')"
-           Text="Set Cs2Managed to the Cities2_Data/Managed directory in your Cities: Skylines II installation." />
-  </Target>
-</Project>

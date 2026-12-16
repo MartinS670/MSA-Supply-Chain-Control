@@ -1,9 +1,0 @@
-{
-  "id": "Cargo3Briar",
-  "name": "MSA SUPPLY CHAIN CONTROL (BETA)",
-  "displayName": "MSA SUPPLY CHAIN CONTROL (BETA)",
-  "version": "1.0.78",
-  "author": "MSA",
-  "description": "Set your own supply chain rules for buying, selling and stock replenishment.",
-  "dependencies": []
-}
