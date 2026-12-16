@@ -1,0 +1,9 @@
+[Bb]in/
+[Oo]bj/
+artifacts/
+.vs/
+*.user
+*.suo
+*.dll
+*.pdb
+*.log
